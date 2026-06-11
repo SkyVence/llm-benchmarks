@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="550.0" y="32" text-anchor="middle" font-family="sans-serif" font-size="22">Overall pass rate</text>
+<line x1="80" y1="400" x2="1060" y2="400" stroke="#222"/>
+<line x1="80" y1="60" x2="80" y2="400" stroke="#222"/>
+<line x1="75" y1="400.0" x2="1060" y2="400.0" stroke="#ddd"/>
+<text x="68" y="404.0" text-anchor="end" font-family="sans-serif" font-size="12">0.0</text>
+<line x1="75" y1="332.0" x2="1060" y2="332.0" stroke="#ddd"/>
+<text x="68" y="336.0" text-anchor="end" font-family="sans-serif" font-size="12">0.2</text>
+<line x1="75" y1="264.0" x2="1060" y2="264.0" stroke="#ddd"/>
+<text x="68" y="268.0" text-anchor="end" font-family="sans-serif" font-size="12">0.4</text>
+<line x1="75" y1="196.0" x2="1060" y2="196.0" stroke="#ddd"/>
+<text x="68" y="200.0" text-anchor="end" font-family="sans-serif" font-size="12">0.6</text>
+<line x1="75" y1="128.0" x2="1060" y2="128.0" stroke="#ddd"/>
+<text x="68" y="132.0" text-anchor="end" font-family="sans-serif" font-size="12">0.8</text>
+<line x1="75" y1="60.0" x2="1060" y2="60.0" stroke="#ddd"/>
+<text x="68" y="64.0" text-anchor="end" font-family="sans-serif" font-size="12">1.0</text>
+<rect x="178.5" y="162.0" width="41.3" height="238.0" fill="#3f7f6f"/>
+<rect x="423.5" y="82.7" width="41.3" height="317.3" fill="#3f7f6f"/>
+<rect x="668.5" y="94.0" width="41.3" height="306.0" fill="#3f7f6f"/>
+<rect x="913.5" y="82.7" width="41.3" height="317.3" fill="#3f7f6f"/>
+<text x="202.5" y="432" transform="rotate(25 202.5,432)" font-family="sans-serif" font-size="12">default_reasoning_temp0.2</text>
+<text x="447.5" y="432" transform="rotate(25 447.5,432)" font-family="sans-serif" font-size="12">no_reasoning_temp0</text>
+<text x="692.5" y="432" transform="rotate(25 692.5,432)" font-family="sans-serif" font-size="12">no_reasoning_temp0.2</text>
+<text x="937.5" y="432" transform="rotate(25 937.5,432)" font-family="sans-serif" font-size="12">no_reasoning_temp0.7</text>
+<rect x="80" y="484" width="14" height="14" fill="#3f7f6f"/>
+<text x="100" y="496" font-family="sans-serif" font-size="13">overall</text>
+</svg>

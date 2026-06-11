@@ -1,0 +1,17 @@
+setting,category,n,passed,accuracy,avg_elapsed_s,tokens
+default_reasoning_temp0.2,agentic,6,4,0.6666666666666666,49.489,7521
+default_reasoning_temp0.2,coding,10,3,0.3,69.3095,17365
+default_reasoning_temp0.2,correctness,8,8,1.0,7.0322499999999994,1417
+default_reasoning_temp0.2,hallucination,6,6,1.0,14.036666666666667,2190
+no_reasoning_temp0,agentic,6,4,0.6666666666666666,3.2895000000000003,432
+no_reasoning_temp0,coding,10,10,1.0,10.088899999999999,2574
+no_reasoning_temp0,correctness,8,8,1.0,0.640875,16
+no_reasoning_temp0,hallucination,6,6,1.0,0.8111666666666667,36
+no_reasoning_temp0.2,agentic,6,4,0.6666666666666666,3.403,451
+no_reasoning_temp0.2,coding,10,9,0.9,10.147700000000002,2569
+no_reasoning_temp0.2,correctness,8,8,1.0,0.641875,16
+no_reasoning_temp0.2,hallucination,6,6,1.0,0.8228333333333332,36
+no_reasoning_temp0.7,agentic,6,4,0.6666666666666666,3.580666666666666,475
+no_reasoning_temp0.7,coding,10,10,1.0,9.222100000000001,2357
+no_reasoning_temp0.7,correctness,8,8,1.0,0.640375,16
+no_reasoning_temp0.7,hallucination,6,6,1.0,0.8071666666666667,36

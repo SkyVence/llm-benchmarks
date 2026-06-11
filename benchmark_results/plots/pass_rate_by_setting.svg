@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="550.0" y="32" text-anchor="middle" font-family="sans-serif" font-size="22">Pass rate by setting</text>
+<line x1="80" y1="400" x2="1060" y2="400" stroke="#222"/>
+<line x1="80" y1="60" x2="80" y2="400" stroke="#222"/>
+<line x1="75" y1="400.0" x2="1060" y2="400.0" stroke="#ddd"/>
+<text x="68" y="404.0" text-anchor="end" font-family="sans-serif" font-size="12">0.0</text>
+<line x1="75" y1="332.0" x2="1060" y2="332.0" stroke="#ddd"/>
+<text x="68" y="336.0" text-anchor="end" font-family="sans-serif" font-size="12">0.2</text>
+<line x1="75" y1="264.0" x2="1060" y2="264.0" stroke="#ddd"/>
+<text x="68" y="268.0" text-anchor="end" font-family="sans-serif" font-size="12">0.4</text>
+<line x1="75" y1="196.0" x2="1060" y2="196.0" stroke="#ddd"/>
+<text x="68" y="200.0" text-anchor="end" font-family="sans-serif" font-size="12">0.6</text>
+<line x1="75" y1="128.0" x2="1060" y2="128.0" stroke="#ddd"/>
+<text x="68" y="132.0" text-anchor="end" font-family="sans-serif" font-size="12">0.8</text>
+<line x1="75" y1="60.0" x2="1060" y2="60.0" stroke="#ddd"/>
+<text x="68" y="64.0" text-anchor="end" font-family="sans-serif" font-size="12">1.0</text>
+<rect x="106.5" y="173.3" width="41.3" height="226.7" fill="#3f7f6f"/>
+<rect x="351.5" y="173.3" width="41.3" height="226.7" fill="#3f7f6f"/>
+<rect x="596.5" y="173.3" width="41.3" height="226.7" fill="#3f7f6f"/>
+<rect x="841.5" y="173.3" width="41.3" height="226.7" fill="#3f7f6f"/>
+<rect x="154.5" y="298.0" width="41.3" height="102.0" fill="#b25f4a"/>
+<rect x="399.5" y="60.0" width="41.3" height="340.0" fill="#b25f4a"/>
+<rect x="644.5" y="94.0" width="41.3" height="306.0" fill="#b25f4a"/>
+<rect x="889.5" y="60.0" width="41.3" height="340.0" fill="#b25f4a"/>
+<rect x="202.5" y="60.0" width="41.3" height="340.0" fill="#5c6f9f"/>
+<rect x="447.5" y="60.0" width="41.3" height="340.0" fill="#5c6f9f"/>
+<rect x="692.5" y="60.0" width="41.3" height="340.0" fill="#5c6f9f"/>
+<rect x="937.5" y="60.0" width="41.3" height="340.0" fill="#5c6f9f"/>
+<rect x="250.5" y="60.0" width="41.3" height="340.0" fill="#8a6d3b"/>
+<rect x="495.5" y="60.0" width="41.3" height="340.0" fill="#8a6d3b"/>
+<rect x="740.5" y="60.0" width="41.3" height="340.0" fill="#8a6d3b"/>
+<rect x="985.5" y="60.0" width="41.3" height="340.0" fill="#8a6d3b"/>
+<text x="202.5" y="432" transform="rotate(25 202.5,432)" font-family="sans-serif" font-size="12">default_reasoning_temp0.2</text>
+<text x="447.5" y="432" transform="rotate(25 447.5,432)" font-family="sans-serif" font-size="12">no_reasoning_temp0</text>
+<text x="692.5" y="432" transform="rotate(25 692.5,432)" font-family="sans-serif" font-size="12">no_reasoning_temp0.2</text>
+<text x="937.5" y="432" transform="rotate(25 937.5,432)" font-family="sans-serif" font-size="12">no_reasoning_temp0.7</text>
+<rect x="80" y="484" width="14" height="14" fill="#3f7f6f"/>
+<text x="100" y="496" font-family="sans-serif" font-size="13">agentic</text>
+<rect x="260" y="484" width="14" height="14" fill="#b25f4a"/>
+<text x="280" y="496" font-family="sans-serif" font-size="13">coding</text>
+<rect x="440" y="484" width="14" height="14" fill="#5c6f9f"/>
+<text x="460" y="496" font-family="sans-serif" font-size="13">correctness</text>
+<rect x="620" y="484" width="14" height="14" fill="#8a6d3b"/>
+<text x="640" y="496" font-family="sans-serif" font-size="13">hallucination</text>
+</svg>

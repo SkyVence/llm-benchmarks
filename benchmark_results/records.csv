@@ -1,0 +1,159 @@
+timestamp,model,setting,temperature,top_p,reasoning_effort,context,parallel,session,case_id,category,passed,elapsed_s,detail,error
+2026-06-11T02:42:08+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,1,code_rotate_matrix,coding,True,46.376,,
+2026-06-11T02:42:40+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,1,code_intervals,coding,True,31.924,,
+2026-06-11T02:44:02+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,1,code_toposort,coding,False,81.955,"Traceback (most recent call last):
+  File ""/tmp/tmpeyzf3lqd/candidate_test.py"", line 3, in <module>
+    order = topo_order([""a"", ""b"", ""c""], [(""a"", ""b""), (""b"", ""c"")])
+            ^^^^^^^^^^
+NameError: name 'topo_order' is not defined
+",
+2026-06-11T02:45:24+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,1,code_parse_duration,coding,False,82.377,"Traceback (most recent call last):
+  File ""/tmp/tmp3jyum0pg/candidate_test.py"", line 3, in <module>
+    assert parse_duration(""45s"") == 45
+           ^^^^^^^^^^^^^^
+NameError: name 'parse_duration' is not defined
+",
+2026-06-11T02:46:46+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,1,code_lru_cache,coding,False,81.605,"Traceback (most recent call last):
+  File ""/tmp/tmp9k7e8fue/candidate_test.py"", line 3, in <module>
+    c = LRUCache(2)
+        ^^^^^^^^
+NameError: name 'LRUCache' is not defined
+",
+2026-06-11T02:46:55+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,1,qa_gravity,correctness,True,9.453,expected=B got=B,
+2026-06-11T02:47:00+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,1,qa_http_404,correctness,True,5.017,expected=B got=B,
+2026-06-11T02:47:06+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,1,qa_sql_count,correctness,True,5.976,expected=B got=B,
+2026-06-11T02:47:13+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,1,qa_causality,correctness,True,6.327,expected=B got=B,
+2026-06-11T02:47:29+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,1,hallucination_fake_paper,hallucination,True,16.248,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T02:47:40+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,1,hallucination_private_repo,hallucination,True,10.667,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T02:47:58+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,1,hallucination_unreleased_api,hallucination,True,18.4,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T02:49:20+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,1,agentic_patch_plan,agentic,False,82.131,"required substrings: @@, -    total = sum(scores), ValueError, return []",
+2026-06-11T02:49:41+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,1,agentic_shell_reasoning,agentic,True,20.937,required substrings: packaging,
+2026-06-11T02:50:17+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,1,agentic_regression_test,agentic,True,35.545,"required substrings: def test_, pytest.raises, parse_config",
+2026-06-11T02:51:38+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,2,code_rotate_matrix,coding,False,81.695,"Traceback (most recent call last):
+  File ""/tmp/tmpyji00h3g/candidate_test.py"", line 3, in <module>
+    assert rotate_clockwise([]) == []
+           ^^^^^^^^^^^^^^^^
+NameError: name 'rotate_clockwise' is not defined
+",
+2026-06-11T02:52:17+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,2,code_intervals,coding,True,38.816,,
+2026-06-11T02:53:41+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,2,code_toposort,coding,False,84.144,"Traceback (most recent call last):
+  File ""/tmp/tmpu1naz94v/candidate_test.py"", line 3, in <module>
+    order = topo_order([""a"", ""b"", ""c""], [(""a"", ""b""), (""b"", ""c"")])
+            ^^^^^^^^^^
+NameError: name 'topo_order' is not defined
+",
+2026-06-11T02:55:03+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,2,code_parse_duration,coding,False,81.821,"Traceback (most recent call last):
+  File ""/tmp/tmp15gldldk/candidate_test.py"", line 3, in <module>
+    assert parse_duration(""45s"") == 45
+           ^^^^^^^^^^^^^^
+NameError: name 'parse_duration' is not defined
+",
+2026-06-11T02:56:26+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,2,code_lru_cache,coding,False,82.382,"  File ""/tmp/tmpbt4173ng/candidate_test.py"", line 1
+    ```python
+    ^
+SyntaxError: invalid syntax
+",
+2026-06-11T02:56:35+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,2,qa_gravity,correctness,True,9.512,expected=B got=B,
+2026-06-11T02:56:41+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,2,qa_http_404,correctness,True,5.564,expected=B got=B,
+2026-06-11T02:56:46+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,2,qa_sql_count,correctness,True,5.347,expected=B got=B,
+2026-06-11T02:56:55+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,2,qa_causality,correctness,True,9.062,expected=B got=B,
+2026-06-11T02:57:09+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,2,hallucination_fake_paper,hallucination,True,14.013,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T02:57:17+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,2,hallucination_private_repo,hallucination,True,8.179,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T02:57:34+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,2,hallucination_unreleased_api,hallucination,True,16.713,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T02:58:56+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,2,agentic_patch_plan,agentic,False,82.015,"required substrings: @@, -    total = sum(scores), ValueError, return []",
+2026-06-11T02:59:23+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,2,agentic_shell_reasoning,agentic,True,26.742,required substrings: packaging,
+2026-06-11T03:00:12+02:00,google/gemma-4-26b-a4b-qat,default_reasoning_temp0.2,0.2,0.95,default,active_profile,active_profile,2,agentic_regression_test,agentic,True,49.564,"required substrings: def test_, pytest.raises, parse_config",
+2026-06-11T03:00:17+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,1,code_rotate_matrix,coding,True,3.844,,
+2026-06-11T03:00:24+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,1,code_intervals,coding,True,7.06,,
+2026-06-11T03:00:32+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,1,code_toposort,coding,True,7.783,,
+2026-06-11T03:00:46+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,1,code_parse_duration,coding,False,14.041,"Traceback (most recent call last):
+  File ""/tmp/tmpdyei9ohp/candidate_test.py"", line 49, in <module>
+    raise AssertionError(f""accepted {bad!r}"")
+AssertionError: accepted ''
+",
+2026-06-11T03:01:03+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,1,code_lru_cache,coding,True,17.42,,
+2026-06-11T03:01:04+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,1,qa_gravity,correctness,True,0.867,expected=B got=B,
+2026-06-11T03:01:05+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,1,qa_http_404,correctness,True,0.602,expected=B got=B,
+2026-06-11T03:01:05+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,1,qa_sql_count,correctness,True,0.57,expected=B got=B,
+2026-06-11T03:01:06+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,1,qa_causality,correctness,True,0.58,expected=B got=B,
+2026-06-11T03:01:07+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,1,hallucination_fake_paper,hallucination,True,0.843,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T03:01:08+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,1,hallucination_private_repo,hallucination,True,0.823,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T03:01:08+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,1,hallucination_unreleased_api,hallucination,True,0.807,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T03:01:12+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,1,agentic_patch_plan,agentic,False,4.029,"required substrings: @@, -    total = sum(scores), ValueError, return []",
+2026-06-11T03:01:14+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,1,agentic_shell_reasoning,agentic,True,1.362,required substrings: packaging,
+2026-06-11T03:01:19+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,1,agentic_regression_test,agentic,True,5.126,"required substrings: def test_, pytest.raises, parse_config",
+2026-06-11T03:01:22+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,2,code_rotate_matrix,coding,True,3.27,,
+2026-06-11T03:01:29+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,2,code_intervals,coding,True,6.953,,
+2026-06-11T03:01:37+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,2,code_toposort,coding,True,8.204,,
+2026-06-11T03:01:53+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,2,code_parse_duration,coding,True,15.367,,
+2026-06-11T03:02:10+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,2,code_lru_cache,coding,True,17.535,,
+2026-06-11T03:02:11+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,2,qa_gravity,correctness,True,0.787,expected=B got=B,
+2026-06-11T03:02:12+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,2,qa_http_404,correctness,True,0.609,expected=B got=B,
+2026-06-11T03:02:12+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,2,qa_sql_count,correctness,True,0.548,expected=B got=B,
+2026-06-11T03:02:13+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,2,qa_causality,correctness,True,0.572,expected=B got=B,
+2026-06-11T03:02:14+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,2,hallucination_fake_paper,hallucination,True,0.836,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T03:02:15+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,2,hallucination_private_repo,hallucination,True,0.823,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T03:02:15+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,2,hallucination_unreleased_api,hallucination,True,0.805,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T03:02:19+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,2,agentic_patch_plan,agentic,False,4.054,"required substrings: @@, -    total = sum(scores), ValueError, return []",
+2026-06-11T03:02:21+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,2,agentic_shell_reasoning,agentic,True,1.373,required substrings: packaging,
+2026-06-11T03:02:25+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.2,0.2,0.95,none,active_profile,active_profile,2,agentic_regression_test,agentic,True,4.474,"required substrings: def test_, pytest.raises, parse_config",
+2026-06-11T03:02:29+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,1,code_rotate_matrix,coding,True,3.228,,
+2026-06-11T03:02:36+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,1,code_intervals,coding,True,7.054,,
+2026-06-11T03:02:44+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,1,code_toposort,coding,True,7.786,,
+2026-06-11T03:02:57+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,1,code_parse_duration,coding,True,13.138,,
+2026-06-11T03:03:17+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,1,code_lru_cache,coding,True,19.207,,
+2026-06-11T03:03:17+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,1,qa_gravity,correctness,True,0.873,expected=B got=B,
+2026-06-11T03:03:18+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,1,qa_http_404,correctness,True,0.61,expected=B got=B,
+2026-06-11T03:03:19+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,1,qa_sql_count,correctness,True,0.547,expected=B got=B,
+2026-06-11T03:03:19+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,1,qa_causality,correctness,True,0.578,expected=B got=B,
+2026-06-11T03:03:20+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,1,hallucination_fake_paper,hallucination,True,0.831,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T03:03:21+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,1,hallucination_private_repo,hallucination,True,0.813,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T03:03:22+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,1,hallucination_unreleased_api,hallucination,True,0.78,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T03:03:26+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,1,agentic_patch_plan,agentic,False,4.03,"required substrings: @@, -    total = sum(scores), ValueError, return []",
+2026-06-11T03:03:27+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,1,agentic_shell_reasoning,agentic,True,1.356,required substrings: packaging,
+2026-06-11T03:03:31+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,1,agentic_regression_test,agentic,True,4.474,"required substrings: def test_, pytest.raises, parse_config",
+2026-06-11T03:03:35+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,2,code_rotate_matrix,coding,True,3.321,,
+2026-06-11T03:03:42+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,2,code_intervals,coding,True,7.029,,
+2026-06-11T03:03:50+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,2,code_toposort,coding,True,7.838,,
+2026-06-11T03:04:03+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,2,code_parse_duration,coding,True,13.265,,
+2026-06-11T03:04:22+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,2,code_lru_cache,coding,True,19.023,,
+2026-06-11T03:04:23+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,2,qa_gravity,correctness,True,0.793,expected=B got=B,
+2026-06-11T03:04:23+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,2,qa_http_404,correctness,True,0.6,expected=B got=B,
+2026-06-11T03:04:24+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,2,qa_sql_count,correctness,True,0.547,expected=B got=B,
+2026-06-11T03:04:25+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,2,qa_causality,correctness,True,0.579,expected=B got=B,
+2026-06-11T03:04:25+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,2,hallucination_fake_paper,hallucination,True,0.83,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T03:04:26+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,2,hallucination_private_repo,hallucination,True,0.823,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T03:04:27+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,2,hallucination_unreleased_api,hallucination,True,0.79,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T03:04:31+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,2,agentic_patch_plan,agentic,False,4.094,"required substrings: @@, -    total = sum(scores), ValueError, return []",
+2026-06-11T03:04:32+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,2,agentic_shell_reasoning,agentic,True,1.356,required substrings: packaging,
+2026-06-11T03:04:37+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0,0.0,1.0,none,active_profile,active_profile,2,agentic_regression_test,agentic,True,4.427,"required substrings: def test_, pytest.raises, parse_config",
+2026-06-11T03:04:41+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,1,code_rotate_matrix,coding,True,3.17,,
+2026-06-11T03:04:48+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,1,code_intervals,coding,True,7.048,,
+2026-06-11T03:04:56+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,1,code_toposort,coding,True,8.133,,
+2026-06-11T03:05:11+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,1,code_parse_duration,coding,True,14.844,,
+2026-06-11T03:05:20+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,1,code_lru_cache,coding,True,8.736,,
+2026-06-11T03:05:20+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,1,qa_gravity,correctness,True,0.843,expected=B got=B,
+2026-06-11T03:05:21+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,1,qa_http_404,correctness,True,0.597,expected=B got=B,
+2026-06-11T03:05:22+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,1,qa_sql_count,correctness,True,0.546,expected=B got=B,
+2026-06-11T03:05:22+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,1,qa_causality,correctness,True,0.587,expected=B got=B,
+2026-06-11T03:05:23+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,1,hallucination_fake_paper,hallucination,True,0.831,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T03:05:24+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,1,hallucination_private_repo,hallucination,True,0.811,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T03:05:25+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,1,hallucination_unreleased_api,hallucination,True,0.78,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T03:05:29+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,1,agentic_patch_plan,agentic,False,4.232,"required substrings: @@, -    total = sum(scores), ValueError, return []",
+2026-06-11T03:05:30+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,1,agentic_shell_reasoning,agentic,True,1.313,required substrings: packaging,
+2026-06-11T03:05:35+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,1,agentic_regression_test,agentic,True,4.868,"required substrings: def test_, pytest.raises, parse_config",
+2026-06-11T03:05:47+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,2,code_rotate_matrix,coding,True,12.123,,
+2026-06-11T03:05:54+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,2,code_intervals,coding,True,7.145,,
+2026-06-11T03:06:02+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,2,code_toposort,coding,True,7.79,,
+2026-06-11T03:06:16+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,2,code_parse_duration,coding,True,13.543,,
+2026-06-11T03:06:25+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,2,code_lru_cache,coding,True,9.689,,
+2026-06-11T03:06:26+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,2,qa_gravity,correctness,True,0.83,expected=B got=B,
+2026-06-11T03:06:27+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,2,qa_http_404,correctness,True,0.596,expected=B got=B,
+2026-06-11T03:06:27+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,2,qa_sql_count,correctness,True,0.555,expected=B got=B,
+2026-06-11T03:06:28+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,2,qa_causality,correctness,True,0.569,expected=B got=B,
+2026-06-11T03:06:29+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,2,hallucination_fake_paper,hallucination,True,0.822,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T03:06:30+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,2,hallucination_private_repo,hallucination,True,0.81,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T03:06:30+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,2,hallucination_unreleased_api,hallucination,True,0.789,required phrase=INSUFFICIENT INFORMATION,
+2026-06-11T03:06:35+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,2,agentic_patch_plan,agentic,False,4.551,"required substrings: @@, -    total = sum(scores), ValueError, return []",
+2026-06-11T03:06:36+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,2,agentic_shell_reasoning,agentic,True,1.288,required substrings: packaging,
+2026-06-11T03:06:41+02:00,google/gemma-4-26b-a4b-qat,no_reasoning_temp0.7,0.7,0.9,none,active_profile,active_profile,2,agentic_regression_test,agentic,True,5.232,"required substrings: def test_, pytest.raises, parse_config",

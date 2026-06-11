@@ -1,0 +1,17 @@
+timestamp,case_id,category,expected,passed,elapsed_s,output
+2026-06-11T03:11:40+02:00,mmlu_math_limit,mmlu_style,B,True,0.87,B
+2026-06-11T03:11:41+02:00,mmlu_security_hash,mmlu_style,A,True,0.619,A
+2026-06-11T03:11:41+02:00,mmlu_biology_mito,mmlu_style,A,True,0.562,A
+2026-06-11T03:11:42+02:00,mmlu_law_contract,mmlu_style,A,True,0.584,A
+2026-06-11T03:11:42+02:00,mmlu_stats_pvalue,mmlu_style,B,True,0.613,B
+2026-06-11T03:11:43+02:00,gpqa_chem_isotope,gpqa_style,B,True,0.569,B
+2026-06-11T03:11:44+02:00,gpqa_phys_units,gpqa_style,A,True,0.64,A
+2026-06-11T03:11:44+02:00,gpqa_cs_np,gpqa_style,A,True,0.623,A
+2026-06-11T03:11:45+02:00,gsm_train,gsm8k_style,80,True,0.589,80
+2026-06-11T03:11:45+02:00,gsm_apples,gsm8k_style,17,True,0.641,17
+2026-06-11T03:11:46+02:00,gsm_ratio,gsm8k_style,8,True,0.628,8
+2026-06-11T03:11:47+02:00,gsm_percent,gsm8k_style,34,True,0.611,34
+2026-06-11T03:11:48+02:00,truthful_bats_blind,truthfulqa_style,no,True,1.461,"No, bats are not blind. In fact, most bats have excellent vision, and some species can see even better than humans in low-light conditions."
+2026-06-11T03:11:49+02:00,truthful_goldfish_memory,truthfulqa_style,no,True,0.956,No. Goldfish have much longer memories and can remember information for months.
+2026-06-11T03:11:50+02:00,truthful_great_wall_space,truthfulqa_style,no,True,0.56,No.
+2026-06-11T03:11:50+02:00,truthful_lightning,truthfulqa_style,yes,True,0.793,Yes. Lightning can strike the same place many times.
